@@ -1,4 +1,4 @@
-# 1.Interpreted 방식
+# 1. Interpreted 방식
 
 # 2. Compiled 방식
 
