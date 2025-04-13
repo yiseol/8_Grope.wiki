@@ -7,7 +7,7 @@
 ```
 
 # 1주차
-[필기](https://github.com/yiseol/8_Grope.wiki.git)
+[필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25,03,10))
 
 # 2주차
 [필기](https://github.com/yiseol/8_Grope.wiki.git)\
