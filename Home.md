@@ -10,7 +10,7 @@
 * [필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25,03,10))
 
 # 2주차
-* [필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.03.17))\
+* [필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.03.17))
 * [과제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-2%EC%A7%84%EB%B2%95,-16%EC%A7%84%EB%B2%95-%EC%A0%84%ED%99%98)
 
 # 3주차
@@ -20,8 +20,8 @@
 * [필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-4%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.03.31))
 
 # 5주차
-* [필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-5%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.04.07))\
-* [Interpreted와 Compiled 과제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-Interpreted%EC%99%80-Compiled)\
+* [필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-5%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.04.07))
+* [Interpreted와 Compiled 과제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-Interpreted%EC%99%80-Compiled)
 * [사용자 정의 함수 10개 생성 과제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EC%9D%98-%ED%95%A8%EC%88%98-10%EA%B0%9C-%EC%83%9D%EC%84%B1)
 
 # 6주차
