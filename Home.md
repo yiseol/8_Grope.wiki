@@ -25,6 +25,8 @@
 * [사용자 정의 함수 10개 생성 과제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EC%9D%98-%ED%95%A8%EC%88%98-10%EA%B0%9C-%EC%83%9D%EC%84%B1)
 
 # 6주차
+* [수업필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-6%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.04.14))
+* [pointer 과제](
 
 # 7주차 
 
