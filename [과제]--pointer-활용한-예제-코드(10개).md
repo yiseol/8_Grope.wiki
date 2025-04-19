@@ -78,4 +78,14 @@ return 0;
 }
 ```
 
-*
+*포인터를 이용한 값 증가
+```c
+#include<stdio.h>
+int main()
+{int a =3;
+int *pa=&a;
+(*pa)++;
+printf_s("a:%d\n",a);
+return 0;
+}
+```
