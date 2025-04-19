@@ -48,3 +48,17 @@ int main()
     return 0;
 }
 ```
+# 이혜원 예제코드
+* 포인터로 두 변수 더하기
+```c
+#include <stdio.h>
+int main()
+{
+int n=5;
+int k=7;
+int *pn =&n;
+int *pk= &k;
+int sum= *pn +*pk;
+printf_s("합: %d\n", sum);
+return0;
+}
