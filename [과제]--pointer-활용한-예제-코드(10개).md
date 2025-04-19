@@ -62,3 +62,20 @@ int sum= *pn +*pk;
 printf_s("합: %d\n", sum);
 return0;
 }
+```
+* 포인터를 통한 곱셈연산
+```c
+# include<stdio.h>
+int main()
+{
+int a= 4;
+int b=5;
+int *pa= &a;
+int *pb= &b;
+int result =(*pa) * (*pb);
+printf_s("곱셈결과: %d\n", result);
+return 0;
+}
+```
+
+*
