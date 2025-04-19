@@ -78,7 +78,7 @@ return 0;
 }
 ```
 
-*포인터를 이용한 값 증가
+* 포인터를 이용한 값 증가
 ```c
 #include<stdio.h>
 int main()
