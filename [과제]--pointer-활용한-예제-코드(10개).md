@@ -89,3 +89,35 @@ printf_s("a:%d\n",a);
 return 0;
 }
 ```
+# 고령경 예제 코드
+* 포인터로 값 바꾸기
+```c
+#include <stdio.h>
+
+int main() {
+    int a = 5;
+    int *p = &a;
+
+    *p = 20; 
+
+    printf("a의 값: %d\n", a);
+
+    return 0;
+}
+```
+* 포인터로 사용자 입력 받기
+```c
+#include <stdio.h>
+
+int main() {
+    int num;
+    int *p = &num;
+
+    printf("숫자를 입력하세요: ");
+    scanf("%d", p);
+
+    printf("입력한 숫자: %d\n", *p);
+
+    return 0;
+}
+```
