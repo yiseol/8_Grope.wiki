@@ -60,7 +60,7 @@ int main()
 
 	*p = (*p) * (*p);
 
-	printf("x의 제곱: %d\n", a);
+	printf("a의 제곱: %d\n", a);
 	return 0;
 }
 
