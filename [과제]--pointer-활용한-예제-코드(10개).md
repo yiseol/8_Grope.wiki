@@ -48,6 +48,73 @@ int main()
     return 0;
 }
 ```
+# 이시현 예제코드
+* 변수의 제곱값 저장하기
+```c
+#include <stdio.h>
+
+int main()
+{
+	int a = 5;
+	int* p = &a;
+
+	*p = (*p) * (*p);
+
+	printf("x의 제곱: %d\n", a);
+	return 0;
+}
+
+```
+* 두 값 중 더 큰 값 출력하
+```c
+#include <stdio.h>
+
+int main()
+{
+	int a = 20;
+	int b = 22;
+
+	int* p1 = &a;
+	int* p2 = &b;
+
+	if (*p1 > *p2)
+	{
+		printf("더 큰 값: %d\n", *p1);
+	}
+	else
+	{
+		printf("더 큰 값: %d\n", *p2);
+	}
+
+	return 0;
+}
+```
+* 두 수를 나누고 몫과 나머지 출력하기
+```c
+#include <stdio.h>
+
+int main()
+{
+	int a = 26;
+	int b = 7;
+
+	int* p1 = &a;
+	int* p2 = &b;
+
+	int q = *p1 / *p2;
+	int r = *p1 % *p2;
+
+	printf("몫: %d\n", q);
+	printf("나머지: %d\n", r);
+
+	return 0;
+}
+
+```
+
+
+***
+
 # 이혜원 예제코드
 * 포인터로 두 변수 더하기
 ```c
