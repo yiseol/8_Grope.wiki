@@ -29,6 +29,7 @@
 * [pointer 과제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D--pointer-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%98%88%EC%A0%9C-%EC%BD%94%EB%93%9C(10%EA%B0%9C))
 
 # 7주차 
+* [수업필기]()
 
 # 8주차
 
