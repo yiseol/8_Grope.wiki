@@ -41,7 +41,7 @@
 
 # 11주차
 * [수업필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-11%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.05.26))
-* [두 좌표의 교차점 출력 과제] ()
+* [두 좌표의 교차점 출력 과제] (https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-%EB%91%90-%EC%A2%8C%ED%91%9C%EC%A0%90%EC%97%90-%EC%A4%91%EA%B0%84%EC%A7%80%EC%A0%90-%EC%B6%9C%EB%A0%A5)
 
 # 12주차
 
