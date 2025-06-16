@@ -48,6 +48,7 @@
 * [수업필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-12%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.06.02))
 
 # 13주차
+* [수업필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-13%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.06.09))
 
 # 14주차
 
