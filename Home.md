@@ -46,7 +46,7 @@
 
 # 12주차
 * [수업필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-12%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.06.02))
-* [(https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EB%B2%88%ED%98%B8-%EC%9E%85%EB%A0%A5%EB%B0%9B%EA%B3%A0-%EC%82%AD%EC%A0%9C)
+* [인덱스 번호 입력받고 삭제](https://github.com/yiseol/8_Grope/wiki/%5B%EA%B3%BC%EC%A0%9C%5D-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EB%B2%88%ED%98%B8-%EC%9E%85%EB%A0%A5%EB%B0%9B%EA%B3%A0-%EC%82%AD%EC%A0%9C)
 
 # 13주차
 * [수업필기](https://github.com/yiseol/8_Grope/wiki/%5B%ED%95%84%EA%B8%B0%5D-13%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%85-(25.06.09))
